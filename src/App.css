@@ -1,0 +1,8 @@
+.nav-link.active{
+    background-color:white ;
+    color: #1f6fe5;
+}
+.top-links.active {
+    background-color: #e7f3ff;
+    color: #1877f2;
+}
