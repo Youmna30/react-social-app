@@ -1,7 +1,7 @@
 import React from "react";
 import logo from "../../assets/route.png";
 import defaultPp from "../../assets/default-profile.png";
-import { NavLink, useNavigate } from "react-router-dom";
+import { Link, NavLink, useNavigate } from "react-router-dom";
 import { useContext } from "react";
 import { authContext } from "../../Context/AuthContext";
 
@@ -34,18 +34,16 @@ const HomeNavBar = () => {
           to={"/home/feed"}
         >
           <span>
-            {" "}
             <i className="fa-regular fa-house fa-lg"></i>
           </span>
           <span className="hidden sm:block">Feed</span>
         </NavLink>
         <NavLink
           className="nav-link flex items-center gap-1.5 rounded-xl px-2.5 py-2 text-sm font-extrabold transition sm:gap-2 sm:px-3.5 hover:bg-white/90 hover:text-slate-900"
-          to={"/x"}
+          to={"/profile"}
         >
           <span>
-            {" "}
-            <i className="fa-regular fa-user fa-lg"></i>{" "}
+            <i className="fa-regular fa-user fa-lg"></i>
           </span>
           <span className="hidden sm:block">Profile</span>
         </NavLink>
@@ -80,12 +78,15 @@ const HomeNavBar = () => {
             className="menu menu-sm dropdown-content mt-2 w-52 rounded-xl border border-slate-200 bg-white p-2 shadow-lg"
           >
             <li>
-              <a className="flex w-full items-center gap-2 rounded-lg px-3 py-2 text-sm  text-slate-700 hover:bg-slate-100">
+              <Link
+                to={"/profile"}
+                className="flex w-full items-center gap-2 rounded-lg px-3 py-2 text-sm  text-slate-700 hover:bg-slate-100"
+              >
                 <span>
                   <i className="fa-regular fa-user"></i>
                 </span>
                 Profile
-              </a>
+              </Link>
             </li>
             <li>
               <a className="flex w-full items-center gap-2 rounded-lg px-3 py-2 text-sm text-slate-700 hover:bg-slate-100">

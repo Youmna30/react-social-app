@@ -21,6 +21,7 @@ import { QueryClientProvider, QueryClient } from "@tanstack/react-query";
 import SinglePost from "./Components/SinglePost/SinglePost";
 import { Toaster } from "react-hot-toast";
 import SuggestionFriends from "./Components/SuggestionFriends/SuggestionFriends";
+import Profile from "./Components/Profile/Profile";
 
 function App() {
   const router = createBrowserRouter([
@@ -61,6 +62,14 @@ function App() {
       element: (
         <ProtectedRoute>
           <SuggestionFriends />
+        </ProtectedRoute>
+      ),
+    },
+    {
+      path: "/profile",
+      element: (
+        <ProtectedRoute>
+          <Profile />
         </ProtectedRoute>
       ),
     },
